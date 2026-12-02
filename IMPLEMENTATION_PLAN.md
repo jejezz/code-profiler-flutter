@@ -484,7 +484,7 @@ profile-engine apply-settings <path> --patch <json-file> [--replace-conflicts ke
    이후 `scripts/bump-version.sh`로만 올린다.
 6. [ ] **앱 골격** — 첫 화면 전에 아래를 먼저 깐다.
    - Saturn 테마 토큰과 공통 위젯 (`conventions/ui-ux.md`)
-   - SeoulNamsan + 대체 글꼴 (`conventions/fonts.md`)
+   - GowunDodum + 대체 글꼴 (`conventions/fonts.md`)
    - `gen-l10n` ko/en + 언어 전환 (`conventions/localization.md`)
    - 시스템/라이트/다크 전환 (`conventions/theming.md`)
    - `window_manager` 창 크기 + `window-placement.md`의 `placeWindowAtStartup` (center: true 금지)
