@@ -6,6 +6,8 @@
 릴리스·버전·패키징·정보 창·아이콘·라이선스·UI/UX·글꼴·언어·테마는
 https://github.com/jejezz/application-release-templates/tree/main/conventions
 규약을 따른다. 이 앱에 적용된 규약 버전: conventions-v1 (미적용: README 본문)
+데스크톱 릴리스는 로컬 방식이다 (`scripts/package.sh`, conventions/workflow.md "로컬 방식"): 태그를 push한 뒤
+macOS·Windows(Git Bash)·Linux에서 각각 태그 커밋으로 `scripts/package.sh --upload vX.Y.Z`, 다 올리면 `gh release edit vX.Y.Z --draft=false`.
 
 ### 앱 정체성 (identity.md 기준, 한 번 정하면 릴리스 후 bundle id/AppId는 바꾸지 않음)
 

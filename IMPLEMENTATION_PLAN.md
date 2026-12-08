@@ -492,15 +492,16 @@ profile-engine apply-settings <path> --patch <json-file> [--replace-conflicts ke
 7. [ ] **정보 창** — `conventions/about-dialog.md` 형식. 버전은 `package_info_plus`로 읽고 하드코딩 금지.
 8. [ ] **릴리스 워크플로 복사** — `application-release-templates/desktop/`의 GitHub Actions·Inno Setup·
    Linux `install.sh`. 시크릿 등록(서명/공증 등, 해당 시).
+   (이후 데스크톱 릴리스는 로컬 방식 `scripts/package.sh`로 바꿨다 — GitHub Actions·시크릿 없음.)
 9. [ ] **README / CLAUDE.md** — `python3 tool/readme/init_readme.py`로 뼈대 생성(`conventions/readme-guide.md`).
    CLAUDE.md의 conventions 버전 고지 줄 유지(현재 `conventions-v1`).
-10. [ ] **첫 태그** — 프리릴리스 `v0.1.0-rc.1`을 태그해서 릴리스 파이프라인이 끝까지 도는 것을 확인.
+10. [ ] **첫 태그** — 프리릴리스 `v0.1.0-rc.1`을 태그하고 OS마다 `scripts/package.sh --upload v0.1.0-rc.1`로 올려 초안 릴리스가 끝까지 만들어지는 것을 확인.
 
 macOS entitlements(샌드박스 해제, `com.apple.security.app-sandbox: false`)는 0.2의 1단계에서
 플랫폼 폴더가 생성된 뒤 바로 적용한다 (아키텍처 규칙 16).
 
 **완료 기준**: `dart analyze`, `flutter analyze` 경고 0, `flutter run -d windows`로 Saturn 테마 적용된
-빈 창 + 정보 창이 뜸, `v0.1.0-rc.1` 태그로 데스크톱 릴리스 워크플로가 끝까지 성공.
+빈 창 + 정보 창이 뜸, `v0.1.0-rc.1` 태그로 데스크톱 릴리스(`scripts/package.sh --upload`)가 끝까지 성공.
 
 ### Phase 1 — 모델과 규칙 로딩
 
