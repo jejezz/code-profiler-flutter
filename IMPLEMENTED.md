@@ -22,7 +22,7 @@
 code-profiler-flutter/
 ├── Claude.md  IMPLEMENTATION_PLAN.md  IMPLEMENTED.md  PLAN.md  LICENSE
 ├── README.md  README.ko.md          # 뼈대만 (본문 {{TODO}} 13곳)
-├── scripts/package.sh              # 로컬 릴리스 패키징 (예전 release.yml 대신), Flutter 3.47.8 고정
+├── .github/workflows/release.yml    # app/ 하위 구조에 맞게 수정, Flutter 3.47.8 고정
 ├── installer/windows/app.iss        # AppId 발급 완료
 ├── scripts/bump-version.sh  tool/readme/
 ├── packages/profile_engine/         # 순수 Dart 엔진 + CLI

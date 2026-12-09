@@ -48,7 +48,7 @@ VS Code CLI에는 프로필 생성 명령이 없어서, 프로필이 없으면 �
 
 | 항목 | 내용 | 비고 |
 |---|---|---|
-| 첫 태그 `v0.1.0-rc.1` | 릴리스 파이프라인 end-to-end 확인이 Phase 0 완료 기준의 마지막 조각 | 사용자가 직접 진행하기로 함(건너뜀). 릴리스는 로컬 방식: OS마다 `scripts/package.sh --upload v0.1.0-rc.1`, 다 올린 뒤 `gh release edit v0.1.0-rc.1 --draft=false`. macOS는 키체인의 Developer ID 인증서와 `daylight-notary` 공증 프로필이 필요(`scripts/package.sh --check`) |
+| 첫 태그 `v0.1.0-rc.1` | 릴리스 파이프라인 end-to-end 확인이 Phase 0 완료 기준의 마지막 조각 | 사용자가 직접 진행하기로 함(건너뜀). macOS 서명·공증 시크릿이 없으면 워크플로의 인증서/서명/공증 단계를 먼저 지워야 함 |
 | README 본문 | `README.md`/`README.ko.md`의 `{{TODO}}` 13곳 | 구조 검사(bootstrap)는 통과. 정식 릴리스 전 필수 |
 | 스크린샷·데모 GIF | `tool/readme/capture.sh`로 교체(지금은 "준비 중" 이미지) | 첫 화면 완성 후 |
 | 아이콘 글리프 해상도 | Icons8 원본이 100px라 1024px로 늘려 씀 | 더 큰 PNG/SVG를 받으면 `app/assets/icon/source_glyph.png` 교체 후 `python tool/icon/generate_icons.py <고양이 PNG>` |
