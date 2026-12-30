@@ -153,3 +153,7 @@ flutter run -d linux     # 또는 macos, windows
 - 단계를 시작할 때 무엇을 할지 짧게 요약하고, 끝날 때 바뀐 파일과 테스트 결과를 보고합니다.
 - 설계 문서와 다르게 구현해야 할 이유가 생기면 먼저 사용자에게 묻고, 합의되면 문서도 함께 고칩니다.
 - 실제 VS Code나 SSH 서버가 필요한 통합 테스트는 `@Tags(['integration'])`을 붙이고 기본 `dart test`에서는 제외합니다.
+
+## 제목 표시줄과 앱 바
+
+- 공통 규약 `conventions/title-bar.md` 적용(2026-12-30). OS가 그리는 제목 표시줄을 바로 아래 앱 바와 같은 색으로 잇고, 창 테두리는 구분선 색을 그 위에 섞어 그린다(`lib/window/title_bar_style.dart`, `windows/runner/title_bar.*`, `MainFlutterWindow.swift`의 `TitleBarStyle`). 제목은 숨기고 첫 화면 앱 바에 아이콘과 앱 이름을 둔다(`lib/window/app_bar_title.dart`). macOS는 **미확인**. `FocusTint`는 다시 넣지 않는다.

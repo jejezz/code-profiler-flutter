@@ -9,7 +9,6 @@ import '../providers/providers.dart';
 import '../services/project_service.dart';
 import '../theme/app_theme.dart';
 import '../widgets/common.dart';
-import '../window/focus_tint.dart';
 
 enum _StepState { pending, running, done, failed }
 
@@ -201,7 +200,6 @@ class _ApplyScreenState extends ConsumerState<ApplyScreen> {
       canPop: !_running,
       child: Scaffold(
         appBar: AppBar(
-          flexibleSpace: const FocusTint(),
           automaticallyImplyLeading: !_running,
           title: Text(l10n.applyTitle),
         ),
