@@ -10,7 +10,6 @@ import '../services/analysis_hints.dart';
 import '../services/project_service.dart';
 import '../theme/app_theme.dart';
 import '../widgets/common.dart';
-import '../window/focus_tint.dart';
 import 'diff_screen.dart';
 
 /// 추천을 확인·수정한다: 프로필 이름, 설치할 확장, 설정 패치.
@@ -117,7 +116,6 @@ class _RecommendationScreenState extends ConsumerState<RecommendationScreen> {
 
     return Scaffold(
       appBar: AppBar(
-        flexibleSpace: const FocusTint(),
         title: Text(l10n.recommendTitle),
       ),
       body: Column(

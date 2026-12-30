@@ -14,7 +14,7 @@ import '../l10n/app_localizations.dart';
 import '../providers/providers.dart';
 import '../theme/app_theme.dart';
 import '../widgets/common.dart';
-import '../window/focus_tint.dart';
+import '../window/app_bar_title.dart';
 import 'analysis_screen.dart';
 import 'settings_screen.dart';
 
@@ -135,8 +135,7 @@ class _ProjectListScreenState extends ConsumerState<ProjectListScreen> {
         autofocus: true,
         child: Scaffold(
           appBar: AppBar(
-            flexibleSpace: const FocusTint(),
-            title: const Text(AppIdentity.displayName),
+            title: const AppBarTitle(),
             actions: [
               IconButton(
                 tooltip: l10n.appSettingsTooltip,

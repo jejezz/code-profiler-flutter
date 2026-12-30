@@ -7,7 +7,6 @@ import '../providers/providers.dart';
 import '../services/project_service.dart';
 import '../theme/app_theme.dart';
 import '../widgets/common.dart';
-import '../window/focus_tint.dart';
 import 'recommendation_screen.dart';
 
 /// 폴더를 분석해 판정된 유형과 근거를 보여준다.
@@ -74,7 +73,6 @@ class _AnalysisScreenState extends ConsumerState<AnalysisScreen> {
     final l10n = AppLocalizations.of(context);
     return Scaffold(
       appBar: AppBar(
-        flexibleSpace: const FocusTint(),
         title: Text(l10n.analysisTitle),
       ),
       body: FutureBuilder<Result<AnalysisBundle>>(

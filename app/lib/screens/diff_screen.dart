@@ -8,7 +8,6 @@ import '../services/analysis_hints.dart';
 import '../services/project_service.dart';
 import '../theme/app_theme.dart';
 import '../widgets/common.dart';
-import '../window/focus_tint.dart';
 import 'apply_screen.dart';
 
 /// `.vscode/settings.json`에 무엇이 바뀌는지 미리 보여주고, 충돌 항목별로 교체 여부를 고르게 한다.
@@ -83,7 +82,6 @@ class _DiffScreenState extends ConsumerState<DiffScreen> {
 
     return Scaffold(
       appBar: AppBar(
-        flexibleSpace: const FocusTint(),
         title: Text(l10n.diffTitle),
       ),
       body: Column(
